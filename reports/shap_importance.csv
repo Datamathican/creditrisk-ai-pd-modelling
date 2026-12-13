@@ -1,0 +1,6 @@
+feature,mean_abs_shap
+debt_income,0.4198651
+utilisation,0.38872612
+prior_missed,0.30797482
+credit_age_months,0.27303526
+income_gbp,0.16267148

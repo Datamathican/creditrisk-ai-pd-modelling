@@ -1,0 +1,1 @@
+{"seed": 42, "n": 12000, "train_months": 12, "calibration_months": 6, "threshold": 0.15}
